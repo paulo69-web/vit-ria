@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Aniversário ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="travado">
+
+  <div id="tela-inicial" class="tela-inicial">
+
+    <div id="explosao-coracoes" class="explosao-coracoes">
+      <span>💗</span>
+      <span>💖</span>
+      <span>💕</span>
+      <span>💘</span>
+      <span>💝</span>
+      <span>❤️</span>
+      <span>💞</span>
+      <span>💓</span>
+      <span>💗</span>
+      <span>💖</span>
+      <span>💕</span>
+      <span>❤️</span>
+      <span>💘</span>
+      <span>💝</span>
+      <span>💞</span>
+      <span>💓</span>
+      <span>💗</span>
+      <span>💖</span>
+      <span>💕</span>
+      <span>❤️</span>
+    </div>
+
+    <div class="caixa-surpresa">
+      <h1 class="titulo-inicial">Tenho uma surpresa para você ❤️</h1>
+      <p class="texto-inicial">Clique no botão quando estiver pronta...</p>
+
+      <button id="botaoAbrir" class="botao-inicial" onclick="abrirSurpresa()">
+        Abrir surpresa 🎁
+      </button>
+    </div>
+  </div>
+
+  <div id="conteudo-site" class="conteudo-site escondido">
+
+    <div class="chuva-coracoes">
+      <span>💗</span>
+      <span>💖</span>
+      <span>💕</span>
+      <span>💘</span>
+      <span>💝</span>
+      <span>❤️</span>
+      <span>💗</span>
+      <span>💖</span>
+    </div>
+
+    <div class="card">
+
+      <div class="topo">
+        <div class="lado">
+          <div class="foto-clicavel" onclick="abrirFoto(this)">
+            <div class="explosao-foto">
+              <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💝</span>
+            </div>
+            <img src="foto1.jpg" alt="Foto 1" class="foto-topo">
+          </div>
+
+          <div class="foto-clicavel" onclick="abrirFoto(this)">
+            <div class="explosao-foto">
+              <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💝</span>
+            </div>
+            <img src="foto2.jpg" alt="Foto 2" class="foto-topo">
+          </div>
+        </div>
+
+        <div class="titulo">
+          <h1>Feliz Aniversário 🎉</h1>
+          <h2>Para a minha princesa Vitória faes ❤️</h2>
+        </div>
+
+        <div class="lado">
+          <div class="foto-clicavel" onclick="abrirFoto(this)">
+            <div class="explosao-foto">
+              <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💝</span>
+            </div>
+            <img src="foto3.jpg" alt="Foto 3" class="foto-topo">
+          </div>
+
+          <div class="foto-clicavel" onclick="abrirFoto(this)">
+            <div class="explosao-foto">
+              <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💝</span>
+            </div>
+            <img src="foto4.jpg" alt="Foto 4" class="foto-topo">
+          </div>
+        </div>
+      </div>
+
+      <div class="caixa-digitando">
+        <h3 class="titulo-carta">Uma mensagem para você 💌</h3>
+        <p id="mensagem-digitando" class="mensagem-digitando"></p>
+
+        <div id="assinatura" class="assinatura escondido">
+          Com amor,<br>
+          Paulo ❤️
+        </div>
+
+        <div id="coracoes-final" class="coracoes-final escondido">
+          💗 💖 💕 💘 💝
+        </div>
+
+        <div class="galeria-memorias">
+          <h3 class="titulo-memorias">Nossas próximas memórias ❤️</h3>
+
+          <p class="texto-memorias">
+            Talvez eu tenha apagado algumas fotos...<br><br>
+            mas não apaguei o que eu sinto por você.<br><br>
+            E quero encher esse lugar<br>
+            com novas memórias nossas.
+          </p>
+
+          <div class="espaco-fotos">
+            <div class="foto-clicavel" onclick="abrirFoto(this)">
+              <div class="explosao-foto">
+                <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💝</span>
+              </div>
+              <div class="foto-vazia">📷</div>
+            </div>
+
+            <div class="foto-clicavel" onclick="abrirFoto(this)">
+              <div class="explosao-foto">
+                <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💝</span>
+              </div>
+              <div class="foto-vazia">📷</div>
+            </div>
+
+            <div class="foto-clicavel" onclick="abrirFoto(this)">
+              <div class="explosao-foto">
+                <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💝</span>
+              </div>
+              <div class="foto-vazia">📷</div>
+            </div>
+
+            <div class="foto-clicavel" onclick="abrirFoto(this)">
+              <div class="explosao-foto">
+                <span>💗</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💝</span>
+              </div>
+              <div class="foto-vazia">📷</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        Que seu novo ano de vida seja maravilhoso e que todos os seus sonhos se realizem.
+        Você merece tudo de melhor nesse mundo. Eu te amo muito! ❤️
+      </p>
+
+      <button onclick="mostrarMensagem()">Clique para ver uma surpresa</button>
+
+      <div id="mensagem" class="mensagem-escondida">
+        ✨ Você é o meu maior presente. Feliz aniversário, meu amor! ❤️✨
+      </div>
+
+      <div id="aviso-audio" class="aviso-audio escondido">
+        Se o áudio não tocar sozinho, toque no botão abaixo 💗
+        <br><br>
+        <button class="botao-audio" onclick="tocarAudioManual()">Ouvir meu áudio 🎧</button>
+      </div>
+
+      <div id="frase-final" class="frase-final escondido">
+        Talvez a vida tenha dado uma pausa na nossa história,<br>
+        mas meu coração nunca deixou de escolher você. ❤️
+      </div>
+
+      <div class="coracoes">💗 💖 💕 💘 💝</div>
+
+      <audio id="meuAudio" preload="auto" playsinline webkit-playsinline>
+        <source src="audio.mp3" type="audio/mpeg">
+      </audio>
+
+      <div class="motivos-amor">
+        <h3>Alguns motivos pra eu te amar 💖</h3>
+
+        <p id="motivoTexto" class="motivo-texto">
+          Clique no botão abaixo...
+        </p>
+
+        <button onclick="mostrarMotivo()">Descobrir mais um motivo 💌</button>
+      </div>
+
+      <footer class="rodape-romantico">
+        <div class="rodape-brilho"></div>
+
+        <div class="rodape-conteudo">
+          <div class="rodape-coracoes topo">💗 💖 💕 ❤️ 💘 💝</div>
+
+          <h2 class="rodape-titulo">Paulo te ama ❤️</h2>
+
+          <p class="rodape-subtitulo">Amor da vida do Paulo 💖</p>
+
+          <p class="rodape-texto">
+            Feito com todo amor que tentei transmitir durante anos ✨<br>
+            porque desde o momento em que você entrou na minha vida,<br>
+            tudo mais claro, ficou mais vivo, sou muito sortudo por ter voce ao meu lado vitorinha.
+          </p>
+
+          <p class="rodape-texto menor">
+            Você é a minha forma de amor favorita, meu pensamento fica muito mais bonito quando se trata de você,<br>
+            e a pessoa que faz meu coração bater diferente todos os dias e sempre fará.
+          </p>
+
+          <div class="rodape-linha"></div>
+
+          <p class="rodape-final">
+            Você é a minha pessoa favorita,<br>
+            o amor da vida do seu amor,<br>
+            e sempre vai ter um espaço somente para você no meu coração. 💌
+          </p>
+
+          <div class="rodape-coracoes final">❤️ 💞 💓 💝 💗</div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <div id="modal-foto" class="modal-foto" onclick="fecharFoto()">
+    <img id="imagem-modal" class="imagem-modal" src="" alt="Foto ampliada">
+  </div>
+
+  <script>
+    const textoDigitando = `Você merece amor,
+merece cuidado,
+merece atenção.
+
+E merece alguém
+que te trate
+da forma certa.
+
+Talvez por isso
+tenhamos passado
+por aquela fase de afastamento.
+
+E eu me arrependo muito
+de não ter sido o homem
+que você precisava ao seu lado
+naquele momento.
+
+Mas o tempo passou,
+e as coisas mudaram.
+
+E hoje eu estou aqui
+não só para te dizer isso…
+
+mas para te mostrar.
+
+Mostrar o quanto eu mudei,
+o quanto eu cresci,
+e o quanto estou disposto
+a fazer isso dar certo.
+
+Porque você
+vale a pena.
+
+E se tem algo que eu quero agora,
+é construir algo bonito com você
+de verdade.
+
+Feliz aniversário, meu amor.`;
+
+    const motivos = [
+      "O seu sorriso ❤️",
+      "O seu jeitinho único 💕",
+      "A forma como você me faz sentir especial 💖",
+      "Sua risada que eu nunca enjoo 💘",
+      "Porque você é você ✨",
+      "Porque você ilumina meus dias ☀️",
+      "Seu olhar que me desmonta 😍",
+      "Porque com você tudo faz sentido 💫",
+      "Seu carinho comigo 🤍",
+      "Porque eu simplesmente amo tudo em você ❤️"
+    ];
+
+    let indiceTexto = 0;
+    let digitandoIniciado = false;
+    let ultimoRastro = 0;
+
+    function abrirSurpresa() {
+      const tela = document.getElementById("tela-inicial");
+      const site = document.getElementById("conteudo-site");
+      const explosao = document.getElementById("explosao-coracoes");
+      const botao = document.getElementById("botaoAbrir");
+
+      botao.disabled = true;
+      explosao.classList.remove("ativa");
+      void explosao.offsetWidth;
+      explosao.classList.add("ativa");
+      tela.classList.add("sumindo");
+
+      setTimeout(() => {
+        tela.style.display = "none";
+        site.classList.remove("escondido");
+        site.classList.add("aparecendo");
+        document.body.classList.remove("travado");
+
+        if (!digitandoIniciado) {
+          digitandoIniciado = true;
+          escreverMensagem();
+        }
+      }, 1500);
+    }
+
+    function escreverMensagem() {
+      const elemento = document.getElementById("mensagem-digitando");
+
+      if (indiceTexto < textoDigitando.length) {
+        if (textoDigitando.charAt(indiceTexto) === "\n") {
+          elemento.innerHTML += "<br>";
+        } else {
+          elemento.innerHTML += textoDigitando.charAt(indiceTexto);
+        }
+
+        indiceTexto++;
+        setTimeout(escreverMensagem, 35);
+      } else {
+        document.getElementById("assinatura").classList.remove("escondido");
+
+        setTimeout(() => {
+          document.getElementById("coracoes-final").classList.remove("escondido");
+        }, 800);
+      }
+    }
+
+    function mostrarMensagem() {
+      document.getElementById("mensagem").style.display = "block";
+
+      const audio = document.getElementById("meuAudio");
+      const avisoAudio = document.getElementById("aviso-audio");
+      const fraseFinal = document.getElementById("frase-final");
+
+      audio.play()
+        .then(() => {
+          avisoAudio.classList.add("escondido");
+          setTimeout(() => {
+            fraseFinal.classList.remove("escondido");
+          }, 800);
+        })
+        .catch(() => {
+          avisoAudio.classList.remove("escondido");
+          setTimeout(() => {
+            fraseFinal.classList.remove("escondido");
+          }, 800);
+        });
+    }
+
+    function tocarAudioManual() {
+      const audio = document.getElementById("meuAudio");
+      const avisoAudio = document.getElementById("aviso-audio");
+      const fraseFinal = document.getElementById("frase-final");
+
+      audio.play()
+        .then(() => {
+          avisoAudio.classList.add("escondido");
+          fraseFinal.classList.remove("escondido");
+        })
+        .catch(() => {
+          alert("Não foi possível tocar o áudio neste aparelho.");
+        });
+    }
+
+    function mostrarMotivo() {
+      const texto = document.getElementById("motivoTexto");
+      const indice = Math.floor(Math.random() * motivos.length);
+      texto.textContent = motivos[indice];
+    }
+
+    function abrirFoto(elemento) {
+      const img = elemento.querySelector("img");
+      if (!img) return;
+
+      const explosao = elemento.querySelector(".explosao-foto");
+      const modal = document.getElementById("modal-foto");
+      const imagemModal = document.getElementById("imagem-modal");
+
+      explosao.classList.remove("ativa");
+      void explosao.offsetWidth;
+      explosao.classList.add("ativa");
+
+      setTimeout(() => {
+        imagemModal.src = img.src;
+        modal.classList.add("ativo");
+      }, 450);
+    }
+
+    function fecharFoto() {
+      document.getElementById("modal-foto").classList.remove("ativo");
+    }
+
+    function criarCoracaoRastro(x, y) {
+      const coracao = document.createElement("span");
+      coracao.className = "coracao-rastro";
+      coracao.textContent = Math.random() > 0.5 ? "💗" : "💖";
+      coracao.style.left = x + "px";
+      coracao.style.top = y + "px";
+      document.body.appendChild(coracao);
+
+      setTimeout(() => {
+        coracao.remove();
+      }, 1200);
+    }
+
+    document.addEventListener("mousemove", function(e) {
+      const agora = Date.now();
+      if (agora - ultimoRastro > 70 && !document.body.classList.contains("travado")) {
+        criarCoracaoRastro(e.clientX, e.clientY);
+        ultimoRastro = agora;
+      }
+    });
+
+    document.addEventListener("touchmove", function(e) {
+      const agora = Date.now();
+      if (agora - ultimoRastro > 90 && !document.body.classList.contains("travado")) {
+        const toque = e.touches[0];
+        if (toque) {
+          criarCoracaoRastro(toque.clientX, toque.clientY);
+          ultimoRastro = agora;
+        }
+      }
+    }, { passive: true });
+  </script>
+
+</body>
+</html>
